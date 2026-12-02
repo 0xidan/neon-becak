@@ -66,6 +66,7 @@ if (params.has('shot')) {
         if (events & EVENT_OVER) screen = SCREEN_OVER;
       } else if (input.takeStart()) {
         world.reset((Math.random() * 1e9) | 0);
+        input.takeBurst(); // a Space pressed on a menu must not fire the bell on frame one
         screen = SCREEN_PLAY;
       }
     }

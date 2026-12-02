@@ -18,14 +18,18 @@ shapes, no image assets, plays offline from static files.
 - **Enter** — start / restart
 
 Coins build a streak: every 4 in a row raises the combo multiplier to
-×2, then ×3. A near miss pays +5 but breaks the streak; a crash costs
-one of 3 lives and breaks it too. Every 30 seconds the wave ticks up —
-traffic gets denser and faster — until the street wins.
+×2, then ×3. Scoring pays for risk: shaving past a vehicle without
+touching it is a near miss worth 5 × the live combo multiplier, and it
+keeps the streak alive — the fastest way up the score is to ride close
+to the traffic, not hide from it. A crash costs one of 3 lives and
+breaks the streak. Every 30 seconds the wave ticks up — traffic gets
+denser and faster — until the street wins.
 
 The screenshots show the four things the bounty asks for: the score at
 the top, lives counted in the top-right corner, the wave number, and a
-game over that shows the final score (plus a wave-3 combo frame and the
-bell burst).
+game over that shows the final score. The cover is the wave-3 frame —
+dense traffic, the ×2 combo lit, the wave banner up — with a wave-1
+run and the bell burst beside it.
 
 ## Run it
 

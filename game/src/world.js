@@ -233,10 +233,12 @@ export class World {
         it.passed = true;
         const gap = Math.abs(it.x - p.x) - (it.w / 2 + PLAYER.width / 2);
         if (gap < NEAR_MISS_PX && s.player.invuln <= 0) {
-          s.score += 5;
-          s.streak = 0;
-          s.comboMult = 1;
-          this.popup(p.x + 44, PLAYER.y + 10, 'NYARIS +5', '#22d3ee');
+          // A near miss pays for the risk: it scores through the live
+          // combo multiplier and keeps the coin streak alive, so the
+          // fastest way to score is to shave past traffic, not hide.
+          const gain = 5 * s.comboMult;
+          s.score += gain;
+          this.popup(p.x + 44, PLAYER.y + 10, `NYARIS +${gain}`, '#22d3ee');
         }
       }
     }

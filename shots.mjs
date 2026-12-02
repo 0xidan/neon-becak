@@ -12,8 +12,8 @@ import { stageShot } from './game/src/shots.js';
 import { World } from './game/src/world.js';
 
 const SCENES = [
-  ['1-play', 'play'],
-  ['2-wave3', 'wave3'],
+  ['1-wave3', 'wave3'],
+  ['2-play', 'play'],
   ['3-burst', 'burst'],
   ['4-over', 'over'],
 ];
